@@ -18,16 +18,17 @@ It provides a structured approach to handling donor data through backend service
 
 ### 🛠️ Technologies and Tools Used
 
-Technology| Purpose
-☕ Java| Backend programming language
-🌱 Spring Boot| Backend application framework
-🍃 Spring Data MongoDB| Database integration
-🍃 MongoDB| NoSQL database
-📦 Maven| Project dependency management and build
-🔗 REST API| Backend communication
-💻 Visual Studio Code| Development environment
-🔧 Git| Version control
-🐙 GitHub| Source code hosting
+| Technology | Purpose |
+|---|---|
+| ☕ Java | Backend programming language |
+| 🌱 Spring Boot | Backend application framework |
+| 🍃 Spring Data MongoDB | Database integration |
+| 🗄️ MongoDB | NoSQL database |
+| 📦 Maven | Project dependency management |
+| 🔗 REST API | Backend communication |
+| 💻 Visual Studio Code | Development environment |
+| 🔧 Git | Version control |
+| 🐙 GitHub | Source code hosting |
 
 ### ✨ Key Features
 
