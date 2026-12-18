@@ -37,6 +37,7 @@ public class BloodService {
         if (blood != null) {
 
             blood.setDonorname(emp.getDonorname());
+            blood.setDob(emp.getDob());
             blood.setPhoneno(emp.getPhoneno());
             blood.setEmail(emp.getEmail());
             blood.setBloodgroup(emp.getBloodgroup());

@@ -16,7 +16,7 @@ import com.example.BloodBankManagementSystem.Model.Blood;
 import com.example.BloodBankManagementSystem.Service.BloodService;
 
 @RestController
-@CrossOrigin(origins = "http://127.0.0.1:5500")
+@CrossOrigin(origins = "http://127.0.0.1:5501")
 public class BloodController {
 
     @Autowired
