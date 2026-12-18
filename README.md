@@ -64,8 +64,19 @@ BloodBankManagementSystem/
 │
 ├── src/
 │   └── main/
-│       └── java/
-│           └── ...
+│       ├── java/
+│       │   └── com/example/BloodBankManagementSystem/
+│       │       ├── Controller/
+│       │       │   └── BloodController.java
+│       │       ├── Model/
+│       │       │   └── Blood.java
+│       │       ├── Repository/
+│       │       │   └── BloodRepo.java
+│       │       └── Service/
+│       │           └── BloodService.java
+│       │
+│       └── resources/
+│           └── application.properties
 │
 ├── pom.xml
 ├── mvnw
